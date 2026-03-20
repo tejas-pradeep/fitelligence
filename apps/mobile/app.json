@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Fitelligence",
+    "slug": "fitelligence",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "fitelligence",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.fitelligence.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Fitelligence uses the camera to analyze meals for calorie tracking.",
+        "NSHealthShareUsageDescription": "Fitelligence reads your health data to provide personalized fitness recommendations.",
+        "NSHealthUpdateUsageDescription": "Fitelligence writes workout data to Apple Health.",
+        "NSCalendarsUsageDescription": "Fitelligence accesses your calendar to schedule workouts around your existing events."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Fitelligence to access your camera for meal tracking."
+        }
+      ]
+    ]
+  }
+}
